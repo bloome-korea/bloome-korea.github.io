@@ -1,0 +1,52 @@
+name: 네이버 블로그 최신 글 동기화
+
+on:
+  schedule:
+    # UTC 기준. 한국시간 09:00, 15:00, 21:00, 03:00 (GitHub 예약 실행은 몇 분 늦을 수 있어요)
+    - cron: "0 0,6,12,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-naver-rss
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pillow 설치
+        run: pip install pillow
+
+      - name: 네이버 RSS 동기화
+        run: python3 scripts/sync_naver_rss.py
+
+      - name: 바뀐 것이 있으면 커밋하고 푸시
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html naver-blog-latest.json naver-thumbs
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "네이버 블로그 최신 글 자동 갱신"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: GitHub Pages 다시 빌드 요청
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages 빌드 요청 실패 (푸시로 자동 배포되면 무시해도 돼요)"
