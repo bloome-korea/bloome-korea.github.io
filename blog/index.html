@@ -94,10 +94,10 @@
 }
 </script>
 <style>
-@font-face{font-family:"Bloome Serif";src:url(cormorant-italic-sub.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Batang";src:url(gowunbatang-sub.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Sans";src:url(pretendard-regular-sub.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Sans";src:url(pretendard-semibold-sub.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Bloome Serif";src:url(/cormorant-italic-sub.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Batang";src:url(/gowunbatang-sub.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Sans";src:url(/pretendard-regular-sub.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Sans";src:url(/pretendard-semibold-sub.woff2) format("woff2");font-weight:600 700;font-display:swap}
 :root{
 --cream:#F2EDE4;--ivory:#FAF7F2;--ink:#2B2B2B;--oat:#D9CFC1;--taupe:#A3968A;--taupe-ink:#6F655C;
 --gold:#B8975A;--gold-ink:#8C6E36;--camel:#7A5236;--choco:#4A3426;--olive:#6E6B4F;--olive-soft:#E6E3D6;
@@ -288,6 +288,13 @@ address{font-style:normal}
  .visit .arch-sm{max-width:380px}
 }
 /* 블루메 블로그: 홈과 같은 색, 글꼴, 여백 */
+.naver-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px 10px 14px;border-radius:999px;background:#03C75A;color:#fff;font-weight:700;font-size:1.02rem;text-decoration:none;box-shadow:0 2px 8px rgba(3,199,90,.25)}
+.naver-btn:hover{background:#02b350}
+.naver-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.naver-btn .nb-icon{flex:none;display:block}
+.source-cta{margin:32px 0 0;padding:22px 20px;background:var(--ivory);border:1px solid var(--oat);text-align:center}
+.source-cta p{margin:0 0 12px;color:var(--taupe-ink);font-size:.98rem}
+.blog-head .naver-cta{margin:20px 0 0}
 .topnav{display:flex;align-items:center;gap:14px}
 .topnav a.navlink{font-size:.94rem;font-weight:600;text-decoration:none;color:var(--ink);padding:6px 2px}
 .topnav a.navlink[aria-current]{border-bottom:1px solid var(--gold)}
@@ -368,6 +375,7 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <p class="label" lang="en">Journal</p>
 <h1>블루메 블로그</h1>
 <p class="lead">40대, 50대 여성을 위한 겨울 코디와 옷 관리 정보를 블루메가 정리했어요. 니트 관리, 겨울 코디 공식처럼 바로 써 볼 수 있는 이야기를 모았어요.</p>
+<p class="naver-cta"><a class="naver-btn" href="https://blog.naver.com/bloome_wirye" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그 바로가기</span></a></p>
 </div>
 </section>
 <section class="sec paper" aria-label="블로그 글 목록" style="padding-top:48px">
@@ -399,6 +407,7 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 </section>
 <section class="sec">
 <div class="wrap narrow">
+<div class="source-cta"><p>매장 소식과 신상 코디는 네이버 블로그에서 더 자주 올려요.</p><a class="naver-btn" href="https://blog.naver.com/bloome_wirye" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그 바로가기</span></a></div>
 <aside class="store-box" aria-labelledby="store-title">
 <h2 id="store-title">블루메 위례점 매장 안내</h2>
 <dl>
