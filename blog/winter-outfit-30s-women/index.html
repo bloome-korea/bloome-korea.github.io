@@ -90,10 +90,10 @@
 }
 </script>
 <style>
-@font-face{font-family:"Bloome Serif";src:url(cormorant-italic-sub.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Batang";src:url(gowunbatang-sub.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Sans";src:url(pretendard-regular-sub.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Sans";src:url(pretendard-semibold-sub.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Bloome Serif";src:url(/cormorant-italic-sub.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Batang";src:url(/gowunbatang-sub.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Sans";src:url(/pretendard-regular-sub.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Sans";src:url(/pretendard-semibold-sub.woff2) format("woff2");font-weight:600 700;font-display:swap}
 :root{
 --cream:#F2EDE4;--ivory:#FAF7F2;--ink:#2B2B2B;--oat:#D9CFC1;--taupe:#A3968A;--taupe-ink:#6F655C;
 --gold:#B8975A;--gold-ink:#8C6E36;--camel:#7A5236;--choco:#4A3426;--olive:#6E6B4F;--olive-soft:#E6E3D6;
@@ -284,6 +284,13 @@ address{font-style:normal}
  .visit .arch-sm{max-width:380px}
 }
 /* 블루메 블로그: 홈과 같은 색, 글꼴, 여백 */
+.naver-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px 10px 14px;border-radius:999px;background:#03C75A;color:#fff;font-weight:700;font-size:1.02rem;text-decoration:none;box-shadow:0 2px 8px rgba(3,199,90,.25)}
+.naver-btn:hover{background:#02b350}
+.naver-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.naver-btn .nb-icon{flex:none;display:block}
+.source-cta{margin:32px 0 0;padding:22px 20px;background:var(--ivory);border:1px solid var(--oat);text-align:center}
+.source-cta p{margin:0 0 12px;color:var(--taupe-ink);font-size:.98rem}
+.blog-head .naver-cta{margin:20px 0 0}
 .topnav{display:flex;align-items:center;gap:14px}
 .topnav a.navlink{font-size:.94rem;font-weight:600;text-decoration:none;color:var(--ink);padding:6px 2px}
 .topnav a.navlink[aria-current]{border-bottom:1px solid var(--gold)}
@@ -373,10 +380,14 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <p>회의가 있는 날에는 리본 블라우스가 편해요. 리본을 묶는 것만으로 별도의 액세서리 없이도 얼굴 주변이 단정해 보이거든요. 그 위에 허리 길이의 짧은 재킷을 걸치면 다리가 길어 보이는 효과가 있어요.</p>
 <p class="tip">트위드 재킷은 표면이 오돌토돌해서 청바지와도 잘 어울려요. 출근룩으로 입었다가 주말까지 이어 입기 좋아요.</p>
 
+
+<figure><img src="/blog/images/outfit30-suede-shearling.jpg" width="1200" height="1600" loading="lazy" alt="포근한 퍼 카라가 달린 브라운 스웨이드 재킷, 안에 줄무늬 이너를 입히고 허리를 끈으로 조인 매장 코디"><figcaption>허리 길이 재킷은 출근룩에서 다리가 길어 보이게 해 줘요.</figcaption></figure>
 <h2>니트를 입는 출근날은 길이만 맞춰 보세요</h2>
 <p>니트 한 장으로 출근하는 날에는 기장에 신경 써 보세요. 허리선 근처에서 끝나는 니트에 허리가 높은 슬랙스를 입으면 다리가 길어 보여요.</p>
 <p class="tip">니트가 길다면 앞쪽만 살짝 바지 안에 넣어 주세요. 허리선이 생겨서 훨씬 날씬해 보여요.</p>
 
+
+<figure><img src="/blog/images/outfit30-knit-rack.jpg" width="900" height="1600" loading="lazy" alt="원목 옷걸이에 줄무늬, 그레이, 그린, 머스터드 니트가 나란히 걸린 매장 행거"><figcaption>짧은 기장 니트는 매장에서 색깔별로 입어 보실 수 있어요.</figcaption></figure>
 <h2>주말룩은 청바지와 블라우스로 편하게</h2>
 <p>주말에는 역시 청바지예요. 허리가 높은 일자 청바지에 블라우스를 넣어 입으면 편하면서도 여성스러운 느낌이 살아요. 위에 밝은색의 가벼운 패딩을 걸치면 놀이터나 마트에 갈 때도 부담이 없어요.</p>
 <p class="tip">앞판에 가는 주름을 잡은 핀턱 블라우스는 청바지와 입어도 단정해 보여요.</p>
@@ -385,6 +396,8 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <p>겨울 포인트 색으로 레드와 버건디를 쓰고 싶다면 온몸이 아니라 한 군데에만 넣어 보세요. 예를 들어 무늬는 스커트 하나에, 색은 상의 하나에만 두면 과하지 않게 포인트가 돼요.</p>
 <p class="tip">레드가 부담스럽다면 조금 더 차분한 버건디부터 시작해 보세요. 회사에 입고 가기에도 무리가 없어요.</p>
 
+
+<figure><img src="/blog/images/outfit30-wine-halfzip-denim.jpg" width="1200" height="2133" loading="lazy" alt="와인색 반집업 니트 안에 흰 이너를 입고 진청 와이드 데님을 맞춘 매장 코디"><figcaption>청바지에 와인색 한 점이면 저녁 약속룩이 돼요.</figcaption></figure>
 <h2>상황별 겨울 코디 한눈에 보기</h2>
 <table class="summary-table">
 <tbody>
@@ -394,6 +407,8 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 </tbody>
 </table>
 
+
+<figure><img src="/blog/images/outfit30-coat-rack.jpg" width="900" height="1600" loading="lazy" alt="브라운, 베이지, 그레이 아우터와 니트가 한쪽 벽에 모여 걸린 매장 모습"><figcaption>출근룩 아우터는 한쪽 벽에 모아 두었어요.</figcaption></figure>
 <p>블루메에서는 출근과 주말에 함께 입기 좋은 니트, 블라우스, 청바지를 직접 입어 보실 수 있어요. 바쁜 하루 끝에 들러 편하게 골라 보세요.</p>
 </div>
 <section class="related" aria-labelledby="rel-title">
@@ -414,7 +429,7 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <p class="phone">📞 전화 문의: 010-7780-7054</p>
 <p class="links"><a href="https://map.naver.com/p/entry/place/2067807474">네이버 지도로 길찾기</a></p>
 </aside>
-<p class="source">원문: <a href="https://blog.naver.com/bloome_wirye/224462825649">네이버 블로그에서 보기</a></p>
+<div class="source-cta"><p>이 글의 원문과 더 많은 사진은 네이버 블로그에 있어요.</p><a class="naver-btn" href="https://blog.naver.com/bloome_wirye/224462825649" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그에서 보기</span></a></div>
 <p class="back"><a href="/blog/">블로그 목록으로</a></p>
 </div>
 </article>
