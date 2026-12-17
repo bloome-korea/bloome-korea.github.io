@@ -90,10 +90,10 @@
 }
 </script>
 <style>
-@font-face{font-family:"Bloome Serif";src:url(cormorant-italic-sub.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Batang";src:url(gowunbatang-sub.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Sans";src:url(pretendard-regular-sub.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Sans";src:url(pretendard-semibold-sub.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Bloome Serif";src:url(/cormorant-italic-sub.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Batang";src:url(/gowunbatang-sub.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Sans";src:url(/pretendard-regular-sub.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Sans";src:url(/pretendard-semibold-sub.woff2) format("woff2");font-weight:600 700;font-display:swap}
 :root{
 --cream:#F2EDE4;--ivory:#FAF7F2;--ink:#2B2B2B;--oat:#D9CFC1;--taupe:#A3968A;--taupe-ink:#6F655C;
 --gold:#B8975A;--gold-ink:#8C6E36;--camel:#7A5236;--choco:#4A3426;--olive:#6E6B4F;--olive-soft:#E6E3D6;
@@ -284,6 +284,13 @@ address{font-style:normal}
  .visit .arch-sm{max-width:380px}
 }
 /* 블루메 블로그: 홈과 같은 색, 글꼴, 여백 */
+.naver-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px 10px 14px;border-radius:999px;background:#03C75A;color:#fff;font-weight:700;font-size:1.02rem;text-decoration:none;box-shadow:0 2px 8px rgba(3,199,90,.25)}
+.naver-btn:hover{background:#02b350}
+.naver-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.naver-btn .nb-icon{flex:none;display:block}
+.source-cta{margin:32px 0 0;padding:22px 20px;background:var(--ivory);border:1px solid var(--oat);text-align:center}
+.source-cta p{margin:0 0 12px;color:var(--taupe-ink);font-size:.98rem}
+.blog-head .naver-cta{margin:20px 0 0}
 .topnav{display:flex;align-items:center;gap:14px}
 .topnav a.navlink{font-size:.94rem;font-weight:600;text-decoration:none;color:var(--ink);padding:6px 2px}
 .topnav a.navlink[aria-current]{border-bottom:1px solid var(--gold)}
@@ -379,6 +386,8 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <li><strong>세탁기:</strong> 니트를 뒤집어 세탁망에 넣고 울 코스를 선택하면 옷감이 덜 상해요.</li>
 </ul>
 
+
+<figure><img src="/blog/images/knit-care-texture.jpg" width="1200" height="1600" loading="lazy" alt="그레이와 아이보리 실이 번갈아 짜인 니트 표면을 가까이 찍은 사진"><figcaption>짜임이 굵은 니트일수록 비비지 말고 눌러 빨아 주세요.</figcaption></figure>
 <h2>니트 건조는 왜 눕혀서 해야 하나요?</h2>
 <p>물에 젖은 니트는 생각보다 무거워요. 그대로 옷걸이에 걸면 무게 때문에 어깨 선과 기장이 아래로 늘어날 수 있어요.</p>
 <ol>
@@ -392,11 +401,17 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <p>보풀은 겨드랑이, 소매, 가방 끈이 스치는 자리처럼 마찰이 많은 곳에 잘 생겨요. 손으로 잡아당기면 실까지 함께 빠질 수 있으니, 보풀 제거기나 니트 전용 빗으로 한 방향으로 가볍게 밀어 주세요.</p>
 <p>크로스백을 자주 메는 분이라면 니트 위에 코트를 한 겹 걸쳐 보세요. 가방 끈이 니트에 직접 닿지 않아서 보풀을 줄이는 데 도움이 돼요.</p>
 
+
+<figure><img src="/blog/images/knit-care-cardigan-closeup.jpg" width="1200" height="1600" loading="lazy" alt="아이보리 니트 가디건의 단추와 앞여밈 부분을 가까이 찍은 사진, 보송한 표면이 보여요"><figcaption>보풀이 잘 생기는 앞여밈과 소매는 한 방향으로만 정리해 주세요.</figcaption></figure>
 <h2>겨울 니트 보관법, 걸까요 갤까요?</h2>
 <p>니트는 옷걸이에 오래 걸어 두면 어깨에 자국이 남기 쉬워요. 돌돌 말거나 반듯하게 개어서 서랍이나 선반에 두고, 무거운 옷은 위에 쌓지 않는 것이 좋아요.</p>
 <p>계절이 바뀌어 정리할 때는 깨끗하게 세탁한 뒤 방충제와 함께 넣어 두세요. 다음 겨울에 꺼냈을 때도 깔끔하게 입을 수 있어요.</p>
+
+<figure><img src="/blog/images/knit-care-ivory-cardigan.jpg" width="1200" height="1600" loading="lazy" alt="아이보리 니트 가디건에 그레이 패턴 스카프를 두르고 차콜 니트 조끼를 겹쳐 건 매장 코디"><figcaption>아이보리 가디건은 개어서 보관하면 어깨 자국 없이 오래 입을 수 있어요.</figcaption></figure>
 <p>가디건처럼 겉에 걸치는 니트는 안에 얇은 이너를 받쳐 입으면 땀이나 화장품이 덜 묻어서 세탁 횟수를 줄일 수 있어요.</p>
 
+
+<figure><img src="/blog/images/knit-care-layered.jpg" width="1200" height="1600" loading="lazy" alt="흰 벽 고리에 걸린 차콜 니트 집업 조끼, 안에 아이보리 가디건과 스카프를 겹친 코디"><figcaption>가디건 위에 조끼를 겹치면 가디건에 마찰이 덜 가요.</figcaption></figure>
 <h2>한눈에 보는 니트 관리 순서</h2>
 <table class="summary-table">
 <tbody>
@@ -427,7 +442,7 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <p class="phone">📞 전화 문의: 010-7780-7054</p>
 <p class="links"><a href="https://map.naver.com/p/entry/place/2067807474">네이버 지도로 길찾기</a></p>
 </aside>
-<p class="source">원문: <a href="https://blog.naver.com/bloome_wirye/224519397053">네이버 블로그에서 보기</a></p>
+<div class="source-cta"><p>이 글의 원문과 더 많은 사진은 네이버 블로그에 있어요.</p><a class="naver-btn" href="https://blog.naver.com/bloome_wirye/224519397053" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그에서 보기</span></a></div>
 <p class="back"><a href="/blog/">블로그 목록으로</a></p>
 </div>
 </article>
