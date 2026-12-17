@@ -57,7 +57,8 @@
   "sameAs": [
     "https://www.instagram.com/bloome_love",
     "https://smartstore.naver.com/bloome_love",
-    "https://map.naver.com/p/entry/place/2067807474"
+    "https://map.naver.com/p/entry/place/2067807474",
+    "https://blog.naver.com/bloome_wirye"
   ]
 }
 </script>
@@ -312,6 +313,17 @@ address{font-style:normal}
  .visit-in{grid-template-columns:.8fr 1.2fr;gap:88px;align-items:center}
  .visit .arch-sm{max-width:380px}
 }
+.topnav{display:flex;align-items:center;gap:14px}
+.topnav a.navlink{font-size:.94rem;font-weight:600;text-decoration:none;color:var(--ink);padding:6px 2px}
+/* home recent blog cards */
+.post-list{list-style:none;margin:0;padding:0;display:grid;gap:40px 24px}
+.post-card a{display:block;text-decoration:none;color:inherit}
+.post-card img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--oat)}
+.post-card .meta{display:block;margin-top:14px;font-size:.88rem;color:var(--olive);font-weight:600}
+.post-card h3{font-family:var(--batang);font-weight:400;font-size:1.2rem;line-height:1.45;margin:4px 0 6px}
+.post-card a:hover h3{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+@media (min-width:600px){.post-list{grid-template-columns:repeat(3,1fr)}}
+
 </style>
 </head>
 <body>
@@ -319,7 +331,10 @@ address{font-style:normal}
 <header class="topbar">
   <div class="topbar-in">
     <a class="logo" href="#top" aria-label="블루메 bloome 위례점 처음으로"><span class="wm" lang="fr">Bloomé</span></a>
-    <a class="topcall" href="tel:01077807054">전화 010-7780-7054</a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a class="navlink" href="/blog/">블로그</a>
+      <a class="topcall" href="tel:01077807054">전화 010-7780-7054</a>
+    </nav>
   </div>
 </header>
 
@@ -330,7 +345,7 @@ address{font-style:normal}
         <img src="store-front.jpg" width="845" height="1200" alt="블루메 위례점 매장 외관. 크림색 벽에 BLOOMÉ 간판, 아치형 입구와 통유리 너머로 옷이 걸린 매장이 보여요" fetchpriority="high">
       </figure>
       <div class="hero-text">
-        <p class="eyebrow">WOMEN'S SELECT SHOP <span aria-hidden="true">|</span> WIRYE</p>
+        <p class="eyebrow">WOMEN'S SELECT SHOP</p>
         <h1 id="hero-title">
           <span class="wm wm-xl" lang="fr" aria-hidden="true">Bloomé</span>
           <span class="h1-name">블루메 bloome 위례점</span>
@@ -368,20 +383,29 @@ address{font-style:normal}
     </div>
   </section>
 
-  <section class="sec paper select" id="select" aria-labelledby="select-title">
+  <section class="sec paper recent-blog" id="recent-blog" aria-labelledby="recent-blog-title">
     <div class="wrap">
-      <p class="label" lang="en">Today's Select</p>
-      <h2 id="select-title">오늘의 셀렉</h2>
-      <p class="lead">사장님이 직접 고른 요즘 옷들이에요. 매장에서 입어 보고 고르실 수 있어요.</p>
-      <ul class="grid">
-        <li><figure><img src="select-ivory-zipup.jpg" width="800" height="1000" loading="lazy" alt="소매에 블랙 삼선이 들어간 아이보리 니트 집업 행거컷"><figcaption><span class="t">아이보리 삼선 니트 집업</span><time datetime="2026-10-18">10월 18일</time></figcaption></figure></li>
-        <li><figure><img src="select-suede-jacket.jpg" width="800" height="1000" loading="lazy" alt="원목 행거에 걸린 진밤색 스웨이드 점퍼, 안에 블랙 티셔츠와 목걸이를 매치한 코디"><figcaption><span class="t">진밤색 스웨이드 점퍼</span><time datetime="2026-10-17">10월 17일</time></figcaption></figure></li>
-        <li><figure><img src="select-black-ribbed-top.jpg" width="800" height="1000" loading="lazy" alt="블랙 유넥 골지 티에 차콜 모직 핀턱 팬츠를 함께 건 행거 코디"><figcaption><span class="t">블랙 유넥 골지 티</span><time datetime="2026-10-17">10월 17일</time></figcaption></figure></li>
-        <li><figure><img src="select-ivory-vneck-knit.jpg" width="800" height="1000" loading="lazy" alt="흰 벽에 걸린 아이보리 브이넥 니트와 블랙 와이드 하의 코디"><figcaption><span class="t">아이보리 브이넥 니트</span><time datetime="2026-10-17">10월 17일</time></figcaption></figure></li>
-        <li><figure><img src="select-stripe-cardigan.jpg" width="800" height="1000" loading="lazy" alt="아이보리 바탕에 블랙 줄무늬가 들어간 니트 가디건과 블랙 팬츠, 옆에 베이지 구두"><figcaption><span class="t">스트라이프 니트 가디건</span><time datetime="2026-10-17">10월 17일</time></figcaption></figure></li>
-        <li><figure><img src="select-ecofur-vest.jpg" width="800" height="1000" loading="lazy" alt="행거에 걸린 복슬복슬한 블랙 에코퍼 니트 조끼"><figcaption><span class="t">블랙 에코퍼 니트 조끼</span><time datetime="2026-10-17">10월 17일</time></figcaption></figure></li>
+      <p class="label" lang="en">Journal</p>
+      <h2 id="recent-blog-title">최근 블로그</h2>
+      <p class="lead">겨울 코디와 옷 관리처럼 바로 써 볼 수 있는 이야기를 정리했어요.</p>
+      <ul class="post-list">
+<li class="post-card"><a href="/blog/winter-outfit-formulas-40s/">
+<img src="/blog/images/winter-outfit-formulas-40s.jpg" width="900" height="1600" loading="lazy" alt="매장 창가 행거에 걸린 아이보리 터틀넥 니트와 베이지 골지 롱스커트, 아래에는 아이보리 앵클부츠가 놓여 있어요">
+<span class="meta"><time datetime="2026-12-17">2026년 12월 17일</time> | 코디</span>
+<h3>40대 여자 겨울 코디, 어른 여자룩을 만드는 겨울 공식 3가지</h3>
+</a></li>
+<li class="post-card"><a href="/blog/winter-outfit-30s-women/">
+<img src="/blog/images/winter-outfit-30s-women.jpg" width="900" height="1125" loading="lazy" alt="매장 쇼윈도 마네킹 두 개, 왼쪽은 줄무늬 니트 가디건과 블랙 스커트, 오른쪽은 후드 점퍼와 니트, 청바지 코디예요">
+<span class="meta"><time datetime="2026-12-17">2026년 12월 17일</time> | 코디</span>
+<h3>30대 여자 겨울 코디, 출근룩과 주말룩을 쉽게 짜는 조합</h3>
+</a></li>
+<li class="post-card"><a href="/blog/knit-care-guide/">
+<img src="/blog/images/knit-care-guide.jpg" width="1200" height="1600" loading="lazy" alt="원목 옷걸이에 걸린 올리브색 브이넥 니트, 보송한 니트 표면과 여유 있는 소매가 보여요">
+<span class="meta"><time datetime="2026-12-17">2026년 12월 17일</time> | 옷 관리</span>
+<h3>겨울 니트 관리 방법, 세탁과 건조와 보관까지 한 번에 정리</h3>
+</a></li>
       </ul>
-      <p class="more"><a href="https://www.instagram.com/bloome_love">새로 들어온 옷은 인스타그램 @bloome_love에서 먼저 보여 드려요</a></p>
+      <p class="more"><a href="/blog/">블로그 글 모두 보기</a></p>
     </div>
   </section>
 
@@ -481,6 +505,7 @@ address{font-style:normal}
       <h2 id="links-title">블루메 바로가기</h2>
       <ul class="linklist">
         <li><a href="https://smartstore.naver.com/bloome_love"><span>스마트스토어 블루메 bloome</span><small>전 상품 무료배송</small></a></li>
+        <li><a href="/blog/"><span>블루메 블로그</span><small>겨울 코디와 옷 관리 이야기</small></a></li>
         <li><a href="https://www.instagram.com/bloome_love"><span>인스타그램 @bloome_love</span><small>신상 소식을 가장 먼저</small></a></li>
         <li><a href="https://map.naver.com/p/entry/place/2067807474"><span>네이버 플레이스</span><small>지도, 길찾기, 소식</small></a></li>
         <li><a href="https://m.place.naver.com/place/2067807474/review"><span>네이버 리뷰 남기기</span><small>다녀가신 후기를 들려주세요</small></a></li>
@@ -499,7 +524,8 @@ address{font-style:normal}
       <li><a href="tel:01077807054">010-7780-7054</a></li>
       <li>월~금 10:30~21:30</li>
       <li>토, 일 11:00~21:00</li>
-      <li>최종 수정 <time datetime="2026-11-02">2026년 11월 2일</time> <a class="staff" href="/board" rel="nofollow">직원전용</a></li>
+      <li><a href="/blog/">블로그</a></li>
+      <li>최종 수정 <time datetime="2026-12-17">2026년 12월 17일</time> <a class="staff" href="/board" rel="nofollow">직원전용</a></li>
     </ul>
   </div>
 </footer>
