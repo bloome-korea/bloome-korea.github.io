@@ -90,10 +90,10 @@
 }
 </script>
 <style>
-@font-face{font-family:"Bloome Serif";src:url(cormorant-italic-sub.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Batang";src:url(gowunbatang-sub.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Sans";src:url(pretendard-regular-sub.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Bloome Sans";src:url(pretendard-semibold-sub.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Bloome Serif";src:url(/cormorant-italic-sub.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Batang";src:url(/gowunbatang-sub.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Sans";src:url(/pretendard-regular-sub.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bloome Sans";src:url(/pretendard-semibold-sub.woff2) format("woff2");font-weight:600 700;font-display:swap}
 :root{
 --cream:#F2EDE4;--ivory:#FAF7F2;--ink:#2B2B2B;--oat:#D9CFC1;--taupe:#A3968A;--taupe-ink:#6F655C;
 --gold:#B8975A;--gold-ink:#8C6E36;--camel:#7A5236;--choco:#4A3426;--olive:#6E6B4F;--olive-soft:#E6E3D6;
@@ -284,6 +284,13 @@ address{font-style:normal}
  .visit .arch-sm{max-width:380px}
 }
 /* 블루메 블로그: 홈과 같은 색, 글꼴, 여백 */
+.naver-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px 10px 14px;border-radius:999px;background:#03C75A;color:#fff;font-weight:700;font-size:1.02rem;text-decoration:none;box-shadow:0 2px 8px rgba(3,199,90,.25)}
+.naver-btn:hover{background:#02b350}
+.naver-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.naver-btn .nb-icon{flex:none;display:block}
+.source-cta{margin:32px 0 0;padding:22px 20px;background:var(--ivory);border:1px solid var(--oat);text-align:center}
+.source-cta p{margin:0 0 12px;color:var(--taupe-ink);font-size:.98rem}
+.blog-head .naver-cta{margin:20px 0 0}
 .topnav{display:flex;align-items:center;gap:14px}
 .topnav a.navlink{font-size:.94rem;font-weight:600;text-decoration:none;color:var(--ink);padding:6px 2px}
 .topnav a.navlink[aria-current]{border-bottom:1px solid var(--gold)}
@@ -376,14 +383,20 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <p>니트는 아이보리, 베이지, 브라운처럼 차분한 기본색으로 고르고, 색은 스카프로만 더해 보세요. 스카프를 목에 한 번 둘러 앞으로 늘어뜨리는 것만으로도 얼굴 주변이 한결 생기 있어 보여요.</p>
 <p class="tip">목이 짧아 보일까 걱정된다면 브이넥 니트에 스카프를 느슨하게 매 주세요. 세로선이 생겨 목이 길어 보여요. 하의와 가방을 같은 브라운 계열로 맞추면 전체가 한 톤으로 정돈돼요.</p>
 
+
+<figure><img src="/blog/images/outfit40-leather-jacket-scarf.jpg" width="1080" height="1350" loading="lazy" alt="브라운 레더 재킷 안에 흰 이너를 입고 그레이 패턴 스카프를 두른 매장 코디"><figcaption>흰 이너에 스카프 한 장만 둘러도 분위기가 달라져요.</figcaption></figure>
 <h2>공식 2. 부드러운 재킷과 와이드 팬츠</h2>
 <p>각이 딱 잡힌 정장 재킷이 답답하게 느껴진다면 어깨 패드 없이 품이 넉넉한 재킷을 골라 보세요. 통이 넓은 바지와 함께 입으면 출근길에도, 모임에도 무리가 없어요.</p>
 <p class="tip">재킷이 넉넉할수록 안에 입는 옷은 얇게 하고, 바지 기장은 발등을 살짝 덮는 정도로 맞추면 다리가 길어 보여요. 가방과 신발을 검정으로 맞추면 단정한 인상이 돼요.</p>
 
+
+<figure><img src="/blog/images/outfit40-suede-jumper.jpg" width="1080" height="1350" loading="lazy" alt="원목 옷걸이에 걸린 브라운 스웨이드 점퍼, 안에 블랙 티셔츠와 긴 목걸이를 매치한 코디"><figcaption>재킷 대신 스웨이드 점퍼를 걸치면 한결 부드러워 보여요.</figcaption></figure>
 <h2>공식 3. 셔츠 카라 니트와 롱스커트, 롱부츠</h2>
 <p>셔츠 위에 니트를 겹쳐 입으면 겨드랑이가 끼고 부해 보일 때가 있어요. 셔츠 카라와 소매 끝이 달린 니트를 고르면 한 장만 입어도 셔츠를 겹쳐 입은 것처럼 보여서 편해요.</p>
 <p class="tip">롱스커트와 롱부츠 사이로 다리가 거의 드러나지 않게 맞추면 따뜻하면서도 길어 보이는 겨울 스커트 코디가 돼요.</p>
 
+
+<figure><img src="/blog/images/outfit40-taupe-cardigan-skirt.jpg" width="1200" height="1600" loading="lazy" alt="토프색 니트 가디건에 흰 배색 라인, 아래에 브라운 시스루 롱스커트를 맞춘 매장 코디"><figcaption>니트 가디건에 롱스커트를 맞추고 롱부츠를 신으면 공식 3과 잘 어울려요.</figcaption></figure>
 <h2>40대 겨울 컬러는 어떻게 고를까요?</h2>
 <p>버건디, 플럼, 다크 브라운처럼 깊이 있는 색이 겨울 옷에 잘 어울려요. 처음에는 한 군데에만 넣어 보세요.</p>
 <ul>
@@ -392,6 +405,8 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <li><strong>포인트만:</strong> 올블랙 차림에 플럼 스카프를 둘러 색을 목에만 넣으면 얼굴이 환해 보여요.</li>
 </ul>
 
+
+<figure><img src="/blog/images/outfit40-brown-wrap-top.jpg" width="900" height="1600" loading="lazy" alt="다크 브라운 랩 스타일 상의 안에 아이보리 이너를 살짝 보이게 입고 다크 팬츠를 맞춘 매장 코디"><figcaption>다크 브라운 상의 하나로 겨울 컬러를 시작해 보세요.</figcaption></figure>
 <h2>오늘의 정리</h2>
 <ul class="recap">
 <li>기본색 니트에는 스카프로 색을 더해요.</li>
@@ -420,7 +435,7 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
 <p class="phone">📞 전화 문의: 010-7780-7054</p>
 <p class="links"><a href="https://map.naver.com/p/entry/place/2067807474">네이버 지도로 길찾기</a></p>
 </aside>
-<p class="source">원문: <a href="https://blog.naver.com/bloome_wirye/224464722734">네이버 블로그에서 보기</a></p>
+<div class="source-cta"><p>이 글의 원문과 더 많은 사진은 네이버 블로그에 있어요.</p><a class="naver-btn" href="https://blog.naver.com/bloome_wirye/224464722734" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그에서 보기</span></a></div>
 <p class="back"><a href="/blog/">블로그 목록으로</a></p>
 </div>
 </article>
