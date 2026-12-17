@@ -316,6 +316,23 @@ address{font-style:normal}
 .topnav{display:flex;align-items:center;gap:14px}
 .topnav a.navlink{font-size:.94rem;font-weight:600;text-decoration:none;color:var(--ink);padding:6px 2px}
 /* home recent blog cards */
+.naver-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px 10px 14px;border-radius:999px;background:#03C75A;color:#fff;font-weight:700;font-size:1.02rem;text-decoration:none;box-shadow:0 2px 8px rgba(3,199,90,.25)}
+.naver-btn:hover{background:#02b350}
+.naver-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.naver-btn .nb-icon{flex:none;display:block}
+.naver-latest{border-top:1px solid var(--oat)}
+.nb-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px;margin-bottom:28px}
+.nb-head h2{margin-bottom:6px}
+.nb-head .lead{margin:0}
+.nb-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 14px}
+.nb-card a{display:block;text-decoration:none;color:inherit}
+.nb-card img,.nb-card .nb-noimg{width:100%;aspect-ratio:1/1;object-fit:cover;background:var(--oat);border-radius:4px}
+.nb-card .nb-noimg{display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-style:italic;color:var(--taupe-ink)}
+.nb-card .meta{display:block;margin-top:10px;font-size:.84rem;color:#02a04a;font-weight:600}
+.nb-card h3{font-size:1rem;font-weight:600;line-height:1.5;margin:4px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nb-card a:hover h3{text-decoration:underline;text-decoration-color:#03C75A;text-underline-offset:4px}
+.nb-more{margin:36px 0 0;text-align:center}
+@media (min-width:900px){.nb-list{grid-template-columns:repeat(3,1fr);gap:40px 24px}}
 .post-list{list-style:none;margin:0;padding:0;display:grid;gap:40px 24px}
 .post-card a{display:block;text-decoration:none;color:inherit}
 .post-card img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--oat)}
@@ -406,6 +423,55 @@ address{font-style:normal}
 </a></li>
       </ul>
       <p class="more"><a href="/blog/">블로그 글 모두 보기</a></p>
+    </div>
+  </section>
+
+  <section class="sec naver-latest" id="naver-blog" aria-labelledby="naver-blog-title">
+    <div class="wrap">
+      <div class="nb-head">
+        <div>
+          <p class="label" lang="en">Naver Blog</p>
+          <h2 id="naver-blog-title">네이버 블로그 최신 글</h2>
+          <p class="lead">신상 코디와 매장 소식은 네이버 블로그에 먼저 올려요.</p>
+        </div>
+        <a class="naver-btn" href="https://blog.naver.com/bloome_wirye" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그 바로가기</span></a>
+      </div>
+      <!-- NAVER_RSS_START -->
+      <!-- 자동 생성: scripts/sync_naver_rss.py, 2026-12-17 10:10 KST. 직접 고치지 마세요 -->
+      <ul class="nb-list">
+        <li class="nb-card"><a href="https://blog.naver.com/bloome_wirye/224519787385" target="_blank" rel="noopener noreferrer">
+          <img src="naver-thumbs/224519787385.jpg" width="720" height="1280" loading="lazy" alt="네이버 블로그 글 대표 사진: 남위례역 옷가게 크리스마스 풍경, 트리와 리스로 꾸민 연말 매장 | 위례 여성복 블루메">
+          <span class="meta"><time datetime="2026-12-17">2026년 12월 17일</time> | 네이버 블로그</span>
+          <h3>남위례역 옷가게 크리스마스 풍경, 트리와 리스로 꾸민 연말 매장 | 위례 여성복 블루메</h3>
+        </a></li>
+        <li class="nb-card"><a href="https://blog.naver.com/bloome_wirye/224519744127" target="_blank" rel="noopener noreferrer">
+          <img src="naver-thumbs/224519744127.jpg" width="720" height="1280" loading="lazy" alt="네이버 블로그 글 대표 사진: 40대 여성 연말 모임룩, 올블랙에 그레이 스카프 하나 | 위례 여성복 블루메">
+          <span class="meta"><time datetime="2026-12-17">2026년 12월 17일</time> | 네이버 블로그</span>
+          <h3>40대 여성 연말 모임룩, 올블랙에 그레이 스카프 하나 | 위례 여성복 블루메</h3>
+        </a></li>
+        <li class="nb-card"><a href="https://blog.naver.com/bloome_wirye/224519397053" target="_blank" rel="noopener noreferrer">
+          <img src="naver-thumbs/224519397053.jpg" width="720" height="960" loading="lazy" alt="네이버 블로그 글 대표 사진: 겨울 니트 보풀 없이 오래 입는 법 | 위례 여성복 블루메가 알려 드리는 니트 세탁과 보관">
+          <span class="meta"><time datetime="2026-12-16">2026년 12월 16일</time> | 네이버 블로그</span>
+          <h3>겨울 니트 보풀 없이 오래 입는 법 | 위례 여성복 블루메가 알려 드리는 니트 세탁과 보관</h3>
+        </a></li>
+        <li class="nb-card"><a href="https://blog.naver.com/bloome_wirye/224519359091" target="_blank" rel="noopener noreferrer">
+          <img src="naver-thumbs/224519359091.jpg" width="720" height="1280" loading="lazy" alt="네이버 블로그 글 대표 사진: 위례 옷가게 블루메, 주말 산책엔 차콜 후드집업 하나면 끝 | 꾸안꾸 캐주얼 코디">
+          <span class="meta"><time datetime="2026-12-16">2026년 12월 16일</time> | 네이버 블로그</span>
+          <h3>위례 옷가게 블루메, 주말 산책엔 차콜 후드집업 하나면 끝 | 꾸안꾸 캐주얼 코디</h3>
+        </a></li>
+        <li class="nb-card"><a href="https://blog.naver.com/bloome_wirye/224519355169" target="_blank" rel="noopener noreferrer">
+          <img src="naver-thumbs/224519355169.jpg" width="720" height="1280" loading="lazy" alt="네이버 블로그 글 대표 사진: 남위례역 옷가게 블루메, 베이비 핑크 반팔 니트에 크림 와이드 팬츠 | 40대 여성 코디">
+          <span class="meta"><time datetime="2026-12-16">2026년 12월 16일</time> | 네이버 블로그</span>
+          <h3>남위례역 옷가게 블루메, 베이비 핑크 반팔 니트에 크림 와이드 팬츠 | 40대 여성 코디</h3>
+        </a></li>
+        <li class="nb-card"><a href="https://blog.naver.com/bloome_wirye/224517598958" target="_blank" rel="noopener noreferrer">
+          <img src="naver-thumbs/224517598958.jpg" width="720" height="1280" loading="lazy" alt="네이버 블로그 글 대표 사진: 위례 여성복 블루메, 포근한 라이트 그레이 뽀글이 후드 자켓 | 겨울 아우터 추천">
+          <span class="meta"><time datetime="2026-12-15">2026년 12월 15일</time> | 네이버 블로그</span>
+          <h3>위례 여성복 블루메, 포근한 라이트 그레이 뽀글이 후드 자켓 | 겨울 아우터 추천</h3>
+        </a></li>
+      </ul>
+      <!-- NAVER_RSS_END -->
+      <p class="nb-more"><a class="naver-btn" href="https://blog.naver.com/bloome_wirye" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그 바로가기</span></a></p>
     </div>
   </section>
 
@@ -525,6 +591,7 @@ address{font-style:normal}
       <li>월~금 10:30~21:30</li>
       <li>토, 일 11:00~21:00</li>
       <li><a href="/blog/">블로그</a></li>
+      <li class="foot-naver"><a class="naver-btn" href="https://blog.naver.com/bloome_wirye" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그 바로가기</span></a></li>
       <li>최종 수정 <time datetime="2026-12-17">2026년 12월 17일</time> <a class="staff" href="/board" rel="nofollow">직원전용</a></li>
     </ul>
   </div>
