@@ -1,7 +1,16 @@
 {
   "source": "https://rss.blog.naver.com/bloome_wirye.xml",
-  "updated_kst": "2026-12-21 01:34",
+  "updated_kst": "2026-12-21 22:53",
   "posts": [
+    {
+      "log_no": "224525634258",
+      "title": "겨울 와이드팬츠 코디, 부해 보이지 않고 다리 길어 보이는 3가지 기준",
+      "url": "https://blog.naver.com/bloome_wirye/224525634258",
+      "date": "2026-12-21",
+      "thumb": "naver-thumbs/224525634258.jpg",
+      "w": 720,
+      "h": 1280
+    },
     {
       "log_no": "224524317398",
       "title": "어른 여자룩 겨울 레이어드, 오트밀 후드 롱코트로 완성하는 톤온톤 코디 | 위례 여성복 블루메",
@@ -46,15 +55,6 @@
       "thumb": "naver-thumbs/224523246743.jpg",
       "w": 720,
       "h": 1280
-    },
-    {
-      "log_no": "224523176210",
-      "title": "40대 롱스커트 코디, 키 작아 보이지 않고 따뜻하게 입는 공식 3가지",
-      "url": "https://blog.naver.com/bloome_wirye/224523176210",
-      "date": "2026-12-19",
-      "thumb": "naver-thumbs/224523176210.jpg",
-      "w": 720,
-      "h": 960
     }
   ]
 }
