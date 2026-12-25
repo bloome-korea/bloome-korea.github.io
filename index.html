@@ -332,14 +332,14 @@ address{font-style:normal}
 .nb-card h3{font-size:1rem;font-weight:600;line-height:1.5;margin:4px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .nb-card a:hover h3{text-decoration:underline;text-decoration-color:#03C75A;text-underline-offset:4px}
 .nb-more{margin:36px 0 0;text-align:center}
-@media (min-width:900px){.nb-list{grid-template-columns:repeat(3,1fr);gap:40px 24px}}
-.post-list{list-style:none;margin:0;padding:0;display:grid;gap:40px 24px}
+@media (min-width:900px){.nb-list{grid-template-columns:repeat(4,1fr);gap:40px 24px}}  /* 최신 4개: 데스크톱 4열 1줄 */
+.post-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:32px 14px}  /* 홈 최근 블로그 4개: 모바일 2열 2x2 */
 .post-card a{display:block;text-decoration:none;color:inherit}
 .post-card img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--oat)}
 .post-card .meta{display:block;margin-top:14px;font-size:.88rem;color:var(--olive);font-weight:600}
 .post-card h3{font-family:var(--batang);font-weight:400;font-size:1.2rem;line-height:1.45;margin:4px 0 6px}
 .post-card a:hover h3{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
-@media (min-width:600px){.post-list{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:900px){.post-list{grid-template-columns:repeat(4,1fr);gap:40px 24px}}  /* 데스크톱 4열 1줄 */
 
 </style>
 </head>
@@ -426,16 +426,6 @@ address{font-style:normal}
 <span class="meta"><time datetime="2026-12-19">2026년 12월 19일</time> | 코디</span>
 <h3>40대 롱스커트 코디, 키 작아 보이지 않고 따뜻하게 입는 3가지 기준</h3>
 </a></li>
-<li class="post-card"><a href="/blog/winter-outfit-formulas-40s/">
-<img src="/blog/images/winter-outfit-formulas-40s.jpg" width="900" height="1600" loading="lazy" alt="매장 창가 행거에 걸린 아이보리 터틀넥 니트와 베이지 골지 롱스커트, 아래에는 아이보리 앵클부츠가 놓여 있어요">
-<span class="meta"><time datetime="2026-12-17">2026년 12월 17일</time> | 코디</span>
-<h3>40대 여자 겨울 코디, 어른 여자룩을 만드는 겨울 공식 3가지</h3>
-</a></li>
-<li class="post-card"><a href="/blog/winter-outfit-30s-women/">
-<img src="/blog/images/winter-outfit-30s-women.jpg" width="900" height="1125" loading="lazy" alt="매장 쇼윈도 마네킹 두 개, 왼쪽은 줄무늬 니트 가디건과 블랙 스커트, 오른쪽은 후드 점퍼와 니트, 청바지 코디예요">
-<span class="meta"><time datetime="2026-12-17">2026년 12월 17일</time> | 코디</span>
-<h3>30대 여자 겨울 코디, 출근룩과 주말룩을 쉽게 짜는 조합</h3>
-</a></li>
       </ul>
       <p class="more"><a href="/blog/">블로그 글 모두 보기</a></p>
     </div>
@@ -474,16 +464,6 @@ address{font-style:normal}
           <span class="meta"><time datetime="2026-12-21">2026년 12월 21일</time> | 네이버 블로그</span>
           <h3>겨울 와이드팬츠 코디, 부해 보이지 않고 다리 길어 보이는 3가지 기준</h3>
         </a></li>
-        <li class="nb-card"><a href="https://blog.naver.com/bloome_wirye/224524317398" target="_blank" rel="noopener noreferrer">
-          <img src="naver-thumbs/224524317398.jpg" width="720" height="960" loading="lazy" alt="네이버 블로그 글 대표 사진: 어른 여자룩 겨울 레이어드, 오트밀 후드 롱코트로 완성하는 톤온톤 코디 | 위례 여성복 블루메">
-          <span class="meta"><time datetime="2026-12-20">2026년 12월 20일</time> | 네이버 블로그</span>
-          <h3>어른 여자룩 겨울 레이어드, 오트밀 후드 롱코트로 완성하는 톤온톤 코디 | 위례 여성복 블루메</h3>
-        </a></li>
-        <li class="nb-card"><a href="https://blog.naver.com/bloome_wirye/224524230623" target="_blank" rel="noopener noreferrer">
-          <img src="naver-thumbs/224524230623.jpg" width="720" height="960" loading="lazy" alt="네이버 블로그 글 대표 사진: 연말 모임룩, 은은하게 반짝이는 브라운 벨벳 롱스커트 코디 | 위례 여성복 블루메">
-          <span class="meta"><time datetime="2026-12-20">2026년 12월 20일</time> | 네이버 블로그</span>
-          <h3>연말 모임룩, 은은하게 반짝이는 브라운 벨벳 롱스커트 코디 | 위례 여성복 블루메</h3>
-        </a></li>
       </ul>
       <!-- NAVER_RSS_END -->
       <p class="nb-more"><a class="naver-btn" href="https://blog.naver.com/bloome_wirye" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그 바로가기</span></a></p>
@@ -506,8 +486,8 @@ address{font-style:normal}
       </div>
       <div class="about-photos">
         <figure class="p-tall"><img src="store-inside.jpg" width="900" height="1125" loading="lazy" alt="밝은 조명 아래 마네킹과 행거에 니트, 스커트, 청바지가 걸린 블루메 매장 안"></figure>
-        <figure><img src="detail-ecofur.jpg" width="800" height="800" loading="lazy" alt="에코퍼 니트 조끼의 부드러운 털 결 확대 사진"></figure>
-        <figure><img src="detail-pintuck-pants.jpg" width="800" height="800" loading="lazy" alt="브라운 모직 핀턱 팬츠 허리의 단추와 탭 디테일 확대 사진"></figure>
+        <figure><img src="select-ivory-vneck-knit.jpg" width="800" height="1000" loading="lazy" alt="흰 벽에 걸린 아이보리 브이넥 케이블 니트와 블랙 하의 코디"></figure>
+        <figure><img src="select-suede-jacket.jpg" width="800" height="1000" loading="lazy" alt="우드 행거에 걸린 브라운 스웨이드 자켓과 블랙 이너 코디"></figure>
       </div>
     </div>
   </section>
