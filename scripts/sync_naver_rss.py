@@ -21,7 +21,7 @@ from datetime import datetime, timezone, timedelta
 
 RSS_URL = "https://rss.blog.naver.com/bloome_wirye.xml"
 BLOG_ID = "bloome_wirye"
-COUNT = 6
+COUNT = 4
 THUMB_W = 720
 UA = {"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"}
 START, END = "<!-- NAVER_RSS_START -->", "<!-- NAVER_RSS_END -->"
