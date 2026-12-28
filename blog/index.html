@@ -292,10 +292,10 @@ address{font-style:normal}
 /* faq */
 .qa-list{border-top:1px solid var(--ink)}
 .qa{padding:22px 0;border-bottom:1px solid var(--oat)}
-.qa h3{font-size:1.08rem;line-height:1.55;font-weight:600;margin:0 0 8px;display:flex;gap:10px}
-.qa h3::before,.qa p::before{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold-ink);font-size:1.3rem;line-height:1.2;flex:none}
+.qa h3{font-size:1.08rem;line-height:1.55;font-weight:600;margin:0 0 8px;display:block;position:relative;padding-left:28px}
+.qa h3::before,.qa p::before{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold-ink);font-size:1.3rem;line-height:1.2;position:absolute;left:0;top:.08em}
 .qa h3::before{content:"Q."}
-.qa p{margin:0;color:#3d3d3d;display:flex;gap:10px}
+.qa p{margin:0;color:#3d3d3d;display:block;position:relative;padding-left:28px}
 .qa p::before{content:"A."}
 
 /* news */
@@ -432,6 +432,10 @@ article.post h1{font-family:var(--batang);font-size:1.95rem;line-height:1.42;mar
  .post-body h2{font-size:1.7rem}
 }
 
+
+/* mobile header: 매장 안내 한 줄 유지, 가로 넘침 방지 (2026-12-28) */
+@media (max-width:599px){.topbar-in{padding-left:10px;padding-right:10px;gap:6px}.topnav{gap:6px}.topnav a.navlink{white-space:nowrap;font-size:.86rem}.logo{font-size:1.5rem}.topcall{padding-left:7px;padding-right:7px;font-size:.8rem}}
+@media (max-width:359px){.topbar-in{flex-wrap:wrap;justify-content:center;gap:4px 12px;padding:8px 12px}.logo{flex:1 0 100%;text-align:center;font-size:2rem}.topnav{flex:0 0 auto;justify-content:center;gap:10px}.topnav a.navlink{font-size:.94rem}.topcall{padding-left:11px;padding-right:11px;font-size:.94rem}}
 </style>
 </head>
 <body>
