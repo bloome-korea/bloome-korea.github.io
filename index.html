@@ -42,13 +42,20 @@
   },
   "geo": { "@type": "GeoCoordinates", "latitude": 37.4643837, "longitude": 127.1394951 },
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Monday", "opens": "10:30", "closes": "21:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Tuesday", "opens": "10:30", "closes": "21:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Wednesday", "opens": "10:30", "closes": "21:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Thursday", "opens": "10:30", "closes": "21:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Friday", "opens": "10:30", "closes": "21:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Saturday", "opens": "11:00", "closes": "21:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Sunday", "opens": "11:00", "closes": "21:00" }
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "https://schema.org/Monday",
+        "https://schema.org/Tuesday",
+        "https://schema.org/Wednesday",
+        "https://schema.org/Thursday",
+        "https://schema.org/Friday",
+        "https://schema.org/Saturday",
+        "https://schema.org/Sunday"
+      ],
+      "opens": "07:00",
+      "closes": "00:00"
+    }
   ],
   "amenityFeature": [
     { "@type": "LocationFeatureSpecification", "name": "지하주차장 3시간 30분 무료", "value": true },
@@ -522,8 +529,9 @@ address{font-style:normal}
         </address>
         <h3 id="hours">영업시간</h3>
         <dl class="info">
-          <dt>월~금</dt><dd>오전 10:30 ~ 밤 9:30</dd>
-          <dt>토 / 일</dt><dd>오전 11:00 ~ 밤 9:00</dd>
+          <dt>매일</dt><dd>오전 7:00 ~ 밤 12:00 (24:00)</dd>
+          <dt>직원 상주</dt><dd>평일 오전 10:30 ~ 밤 9:30</dd>
+          <dt>무인 운영</dt><dd>평일 오전 7:00 ~ 오전 10:30, 평일 밤 9:30 ~ 밤 12:00,<br>주말 오전 7:00 ~ 밤 12:00</dd>
         </dl>
         <div class="cta left">
           <a class="btn primary" href="https://map.naver.com/p/entry/place/2067807474">네이버 지도로 길찾기</a>
@@ -584,8 +592,9 @@ address{font-style:normal}
       <li>블루메 bloome 위례점</li>
       <li>경기 성남시 수정구 위례서일로 34 <span class="nw">위례성희프라자 112호</span></li>
       <li><a href="tel:01077807054">010-7780-7054</a></li>
-      <li>월~금 10:30~21:30</li>
-      <li>토, 일 11:00~21:00</li>
+      <li>매일 07:00~24:00 운영</li>
+      <li>직원 상주: 평일 10:30~21:30</li>
+      <li>무인 운영: 평일 07:00~10:30, 평일 21:30~24:00, 주말 07:00~24:00</li>
       <li><a href="/store/">매장 안내</a></li>
       <li><a href="/blog/">블로그</a></li>
       <li class="foot-naver"><a class="naver-btn" href="https://blog.naver.com/bloome_wirye" target="_blank" rel="noopener noreferrer"><svg class="nb-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M7 6.5h3.4l3.6 5.3V6.5H17v11h-3.4L10 12.2v5.3H7z" fill="#03C75A"/></svg><span>네이버 블로그 바로가기</span></a></li>
