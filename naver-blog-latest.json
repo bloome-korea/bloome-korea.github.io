@@ -1,7 +1,16 @@
 {
   "source": "https://rss.blog.naver.com/bloome_wirye.xml",
-  "updated_kst": "2026-12-28 21:41",
+  "updated_kst": "2026-12-30 21:34",
   "posts": [
+    {
+      "log_no": "224537195508",
+      "title": "에코퍼 조끼 코디, 니트 위에 걸치기만 해도 포근한 아이보리와 베이지",
+      "url": "https://blog.naver.com/bloome_wirye/224537195508",
+      "date": "2026-12-30",
+      "thumb": "naver-thumbs/224537195508.jpg",
+      "w": 720,
+      "h": 960
+    },
     {
       "log_no": "224534418055",
       "title": "연말 모임룩, 과하지 않게 분위기 내는 겨울 코디 3가지",
@@ -28,15 +37,6 @@
       "thumb": "naver-thumbs/224530793773.jpg",
       "w": 720,
       "h": 1022
-    },
-    {
-      "log_no": "224528469608",
-      "title": "니트 조끼 코디, 베이지 베스트와 블랙 롱스커트로 단정한 겨울 레이어드",
-      "url": "https://blog.naver.com/bloome_wirye/224528469608",
-      "date": "2026-12-23",
-      "thumb": "naver-thumbs/224528469608.jpg",
-      "w": 720,
-      "h": 960
     }
   ]
 }
