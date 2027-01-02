@@ -1,7 +1,16 @@
 {
   "source": "https://rss.blog.naver.com/bloome_wirye.xml",
-  "updated_kst": "2027-01-01 21:43",
+  "updated_kst": "2027-01-02 21:41",
   "posts": [
+    {
+      "log_no": "224540856110",
+      "title": "브이넥 니트 코디, 목이 편안한 더스티 핑크 니트로 주말까지 화사하게",
+      "url": "https://blog.naver.com/bloome_wirye/224540856110",
+      "date": "2027-01-02",
+      "thumb": "naver-thumbs/224540856110.jpg",
+      "w": 720,
+      "h": 960
+    },
     {
       "log_no": "224539747318",
       "title": "30~40대 여성 머플러 코디, 줄무늬 니트에 색 하나만 더해도 화사하게",
@@ -28,15 +37,6 @@
       "thumb": "naver-thumbs/224534418055.jpg",
       "w": 720,
       "h": 720
-    },
-    {
-      "log_no": "224531837478",
-      "title": "반집업 맨투맨 코디, 지퍼 하나로 분위기 달라지는 아이보리 그레이 겨울 데일리룩",
-      "url": "https://blog.naver.com/bloome_wirye/224531837478",
-      "date": "2026-12-26",
-      "thumb": "naver-thumbs/224531837478.jpg",
-      "w": 720,
-      "h": 960
     }
   ]
 }
